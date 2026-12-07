@@ -1,0 +1,5 @@
+AIM
+To demonstrate common string-handling functions in C using a menu-driven program.
+
+PROJECT EXPLANATION
+This program provides a menu for performing string operations: finding length with strlen(), copying with strcpy(), joining strings with strcat(), comparing strings with strcmp(), and reversing a string using a user-defined reverse() function. A switch statement processes the user's choice, and a loop continues until Exit is selected. The practical demonstrates character arrays, string.h functions and menu-driven programming.

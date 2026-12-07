@@ -1,0 +1,5 @@
+AIM
+To find and display all prime numbers within a user-defined range.
+
+PROJECT EXPLANATION
+This program accepts lower and upper limits and checks every number in that range. A separate isPrime() function tests whether a number is prime by checking for divisors. Numbers that pass the test are displayed. The program demonstrates functions, function declarations, loops, conditions and the concept of prime numbers.

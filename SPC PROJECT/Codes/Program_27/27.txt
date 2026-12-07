@@ -1,0 +1,5 @@
+AIM
+To add two distances represented in feet and inches using a structure.
+
+PROJECT EXPLANATION
+This program defines a Distance structure with feet and inches as its members. It accepts two distances, adds their feet and inches separately, and checks whether the total inches reach 12. If they do, it converts 12 inches into one additional foot. The practical demonstrates structures, member access and simple unit conversion.

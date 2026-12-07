@@ -1,0 +1,5 @@
+AIM
+To check whether a number is an Armstrong number using loops in C.
+
+PROJECT EXPLANATION
+This program accepts a number, counts its digits and calculates the sum of each digit raised to the power of the number of digits. It uses loops to extract digits and multiply each digit the required number of times. Finally, it compares the calculated sum with the original number to decide whether it is an Armstrong number.

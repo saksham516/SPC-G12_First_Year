@@ -1,0 +1,5 @@
+AIM
+To store and display the details of three students using a structure.
+
+PROJECT EXPLANATION
+This program defines a Student structure containing a roll number, name and marks. It accepts these details for three students and stores them in an array of structures. The program then displays the records in a table. It demonstrates how structures group different data types into one record and how arrays can store multiple records.

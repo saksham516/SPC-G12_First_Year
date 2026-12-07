@@ -1,0 +1,5 @@
+AIM
+To demonstrate the use of macros and symbolic constants in C.
+
+PROJECT EXPLANATION
+This program uses the #define preprocessor directive to declare constants and function-like macros. It defines PI and MAX_SIZE, then uses macros to calculate the square of a number and the area of a circle. The program demonstrates how macros can make repeated values and simple expressions easier to reuse in a C program.

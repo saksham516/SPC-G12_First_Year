@@ -1,0 +1,5 @@
+AIM
+To calculate the sum of the first n natural numbers using a while loop.
+
+PROJECT EXPLANATION
+This program asks the user to enter a value of n and uses a while loop to add all natural numbers from 1 to n. It displays the calculated sum and verifies the result using the formula n(n+1)/2. The practical demonstrates loop initialization, condition checking, updating a counter and accumulating a total.

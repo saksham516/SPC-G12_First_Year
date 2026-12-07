@@ -1,0 +1,5 @@
+AIM
+To check whether an alphabet is a vowel or consonant and whether a number is positive, negative or zero.
+
+PROJECT EXPLANATION
+This program uses switch statements to identify vowels and classify an entered number. It checks both uppercase and lowercase vowels. If the character is another alphabet, it is reported as a consonant; non-alphabet characters are identified separately. The program then checks whether an integer is positive, negative or zero, demonstrating selection and conditional logic.

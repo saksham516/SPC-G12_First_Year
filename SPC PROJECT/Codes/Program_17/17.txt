@@ -1,0 +1,5 @@
+AIM
+To display a six-by-six multiplication table using nested loops.
+
+PROJECT EXPLANATION
+This program prints a multiplication table from 1 to 6 in a grid format. Two nested for loops control the rows and columns, and each cell displays the product of the current row and column numbers. Formatted output keeps the values aligned. The practical demonstrates nested loops, multiplication and tabular console output.

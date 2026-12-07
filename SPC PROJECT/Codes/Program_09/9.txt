@@ -1,0 +1,5 @@
+AIM
+To evaluate mathematical expressions using arithmetic operators and math library functions in C.
+
+PROJECT EXPLANATION
+This program accepts values from the user and evaluates mathematical formulas. It calculates final velocity and displacement using motion equations, evaluates an expression containing a square root, and calculates the hypotenuse using the square-root and power functions. It demonstrates arithmetic expressions, floating-point input and output, and the use of functions from the math.h library.

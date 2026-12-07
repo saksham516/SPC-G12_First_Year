@@ -1,0 +1,5 @@
+AIM
+To multiply two matrices using two-dimensional arrays in C.
+
+PROJECT EXPLANATION
+This program accepts the row and column sizes of two matrices and checks whether multiplication is possible. Matrix multiplication is performed only when the number of columns in the first matrix equals the number of rows in the second. Nested loops calculate each element of the product matrix, which is then displayed. The practical demonstrates two-dimensional arrays and matrix operations.

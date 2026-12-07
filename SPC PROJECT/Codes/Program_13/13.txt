@@ -1,0 +1,5 @@
+AIM
+To count the digits of a number and display its reverse using a while loop.
+
+PROJECT EXPLANATION
+This program takes an integer as input and processes it one digit at a time. The remainder operator extracts the last digit, and division by 10 removes that digit from the number. The program counts how many digits are present and builds the reversed number. It demonstrates digit extraction, arithmetic operations and repetition using a while loop.

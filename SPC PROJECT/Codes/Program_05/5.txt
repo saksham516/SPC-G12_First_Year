@@ -1,0 +1,5 @@
+AIM
+To demonstrate variables, constants, data types, identifiers and scope in C.
+
+PROJECT EXPLANATION
+This program declares variables of different data types, including int, float, char and double. It also demonstrates a constant, a macro, a global variable and identifiers with different naming styles. An inner block declares another variable with the same name as an outer variable to show local scope and variable shadowing. The output helps explain how C stores and displays different kinds of values.

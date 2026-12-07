@@ -1,0 +1,5 @@
+AIM
+To write and execute a basic C program that displays “Hello, World!”.
+
+PROJECT EXPLANATION
+This is a beginner-level C program that prints the message “Hello, World!” on the screen. It introduces the basic structure of a C program, including the stdio.h header file, the main() function, the printf() statement and the return statement. It helps beginners understand how to compile and run a simple C program and display output in the console.

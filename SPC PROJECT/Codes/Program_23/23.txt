@@ -1,0 +1,5 @@
+AIM
+To identify and display duplicate elements in an integer array.
+
+PROJECT EXPLANATION
+This program accepts a list of integers and checks which values occur more than once. It uses nested loops to count the occurrences of each value and avoids printing the same duplicate value repeatedly. Each duplicate is displayed with its frequency. The practical demonstrates array traversal, comparisons, counters and nested loops.

@@ -1,0 +1,5 @@
+AIM
+To demonstrate user-defined functions for factorial, prime checking and swapping two numbers.
+
+PROJECT EXPLANATION
+This program performs three tasks using separate functions. It calculates the factorial of a number, checks whether another number is prime, and swaps two values. The swap() function uses pointers so that changes are made to the original variables. The practical demonstrates function declarations, return values, parameters and pointers in C.

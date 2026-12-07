@@ -1,0 +1,5 @@
+AIM
+To assign a grade and display remarks using if-else and switch statements in C.
+
+PROJECT EXPLANATION
+This program accepts marks from 0 to 100 and checks whether the entered value is valid. It uses an if-else ladder to assign a grade based on the marks and a switch statement to display suitable remarks for that grade. It demonstrates decision-making statements and shows how different conditions can control the flow of a program.

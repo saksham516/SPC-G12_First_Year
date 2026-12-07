@@ -1,0 +1,5 @@
+AIM
+To find the largest of three numbers and demonstrate type casting in C.
+
+PROJECT EXPLANATION
+This program accepts three numbers and uses the conditional (ternary) operator to find the maximum value. It then demonstrates type conversion with integer and floating-point values, including converting a character to its numeric code and converting a number to a character. The program helps explain conditional expressions and the effect of explicit type casting on calculations and output.

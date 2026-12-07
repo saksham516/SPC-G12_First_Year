@@ -1,0 +1,5 @@
+AIM
+To accept and display student details and calculate total marks and percentage.
+
+PROJECT EXPLANATION
+This program asks the user to enter a student's name, age and marks in three subjects. It calculates the total marks by adding the three subject scores and finds the percentage by dividing the total by three. It then displays all the entered details and calculated results in an organized format. The program demonstrates input using scanf(), output using printf(), variables and basic arithmetic operations.
