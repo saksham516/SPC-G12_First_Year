@@ -1,0 +1,5 @@
+AIM
+To generate the Fibonacci series for a given number of terms.
+
+PROJECT EXPLANATION
+This program asks the user how many terms are required and prints the Fibonacci series. It starts with 0 and 1, then calculates each next term by adding the previous two terms. A for loop repeats this process until the requested number of terms has been displayed. The program demonstrates loops, variable updating and sequence generation.

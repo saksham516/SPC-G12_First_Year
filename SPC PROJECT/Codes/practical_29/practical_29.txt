@@ -1,0 +1,5 @@
+AIM
+To store employee salary details and calculate gross salary using structures.
+
+PROJECT EXPLANATION
+This program defines an Employee structure containing an employee ID, name and an array for basic pay, HRA and DA. It accepts the details of five employees, calculates each employee's gross salary by adding the three pay components, and displays the information in a table. The practical demonstrates arrays of structures, structure members and arithmetic calculations.

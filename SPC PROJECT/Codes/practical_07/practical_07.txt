@@ -1,0 +1,5 @@
+AIM
+To demonstrate arithmetic, relational, logical, assignment, increment, decrement and bitwise operators in C.
+
+PROJECT EXPLANATION
+This program uses sample integer values to demonstrate the main categories of C operators. It performs arithmetic calculations, compares values with relational operators, combines conditions with logical operators, and updates a variable using assignment operators. It also shows pre-increment, post-increment, decrement and bitwise operations such as AND, OR, XOR, complement and shifts.

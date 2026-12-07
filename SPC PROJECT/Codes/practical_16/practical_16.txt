@@ -1,0 +1,5 @@
+AIM
+To print two star patterns using nested for loops in C.
+
+PROJECT EXPLANATION
+This program uses nested for loops to print two star patterns. The first pattern forms a left-aligned increasing triangle, while the second adds spaces to form a right-aligned triangle. The outer loop controls the rows and the inner loops control spaces and stars. It demonstrates nested loops and how repeated characters can be arranged into patterns.

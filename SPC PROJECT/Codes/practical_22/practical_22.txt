@@ -1,0 +1,5 @@
+AIM
+To calculate statistics from an array and add two 2x2 matrices.
+
+PROJECT EXPLANATION
+This program first accepts marks for five students and stores them in an array. It calculates the total, average, highest and lowest marks. It then accepts the elements of two 2x2 matrices, adds corresponding elements and displays the resulting matrix. The practical demonstrates one-dimensional arrays, two-dimensional arrays and nested loops.

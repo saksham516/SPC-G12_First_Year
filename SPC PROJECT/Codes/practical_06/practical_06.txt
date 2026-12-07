@@ -1,0 +1,5 @@
+AIM
+To demonstrate the size of C data types and perform arithmetic operations.
+
+PROJECT EXPLANATION
+This program uses sizeof() to display the memory size of common C data types, such as char, int, float and double. It also performs arithmetic operations on integers, demonstrates integer division and remainder, and shows how type casting can produce a decimal result. Additional examples display unsigned and long long integer values.

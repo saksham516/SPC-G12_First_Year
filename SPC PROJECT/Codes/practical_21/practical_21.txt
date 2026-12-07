@@ -1,0 +1,5 @@
+AIM
+To demonstrate auto, static, register and extern storage classes in C.
+
+PROJECT EXPLANATION
+This program shows how C storage classes affect variables. A function is called repeatedly to compare an auto variable, which is initialized again on each call, with a static variable, which retains its value. It also demonstrates a register variable in a loop and accesses a global variable using extern. The output helps explain variable lifetime, scope and storage-class behaviour.

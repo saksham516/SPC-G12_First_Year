@@ -1,0 +1,5 @@
+AIM
+To demonstrate the use of printf() and escape sequences in C.
+
+PROJECT EXPLANATION
+This program displays multiple messages using printf(). It demonstrates how escape sequences such as \t can insert tab spaces and how quotation marks can be printed inside a string using an escape character. The program gives practice with formatted output and shows how special characters can control the appearance of text displayed in the console.

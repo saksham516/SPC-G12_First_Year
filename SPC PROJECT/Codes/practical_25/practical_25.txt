@@ -1,0 +1,5 @@
+AIM
+To find and display the transpose of a matrix.
+
+PROJECT EXPLANATION
+This program accepts the dimensions and elements of a matrix. It creates the transpose by interchanging the row and column positions of each element, storing A[i][j] at T[j][i]. It then displays both the original matrix and its transpose. The practical demonstrates two-dimensional arrays, nested loops and matrix indexing.

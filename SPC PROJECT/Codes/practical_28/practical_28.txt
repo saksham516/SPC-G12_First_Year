@@ -1,0 +1,5 @@
+AIM
+To add two complex numbers using a structure and a user-defined function.
+
+PROJECT EXPLANATION
+This program defines a Complex structure with real and imaginary parts. It accepts two complex numbers and passes them to an add() function. The function adds the real parts and imaginary parts separately and returns the resulting complex number. The result is displayed in standard complex-number form. The practical demonstrates structures, functions and handling grouped data.

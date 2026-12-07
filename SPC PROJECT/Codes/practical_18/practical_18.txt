@@ -1,0 +1,5 @@
+AIM
+To demonstrate Fibonacci numbers, sum of even numbers, and break, continue and goto statements in C.
+
+PROJECT EXPLANATION
+This program contains three parts. First, it displays the first ten Fibonacci numbers. Next, it accepts a limit N and calculates the sum of even numbers up to that limit. Finally, it demonstrates continue by skipping multiples of three, break by stopping a loop, and goto by transferring control to a labeled statement. It introduces different loop-control statements.
